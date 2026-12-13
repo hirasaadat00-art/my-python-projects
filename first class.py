@@ -1,3 +1,5 @@
+#old code-calculator
+
 #num1=float(input("enter first number:"))
 #num2=float(input("enter second number:"))
 
@@ -35,11 +37,117 @@
 #z=x+y
 #print("the sum of x and y is:",z)
 
-#new code-calculator
-def hello(to="world"):
-    print("hello,",to)
+#old code-calculator
+#def hello(to="world"):
+    #print("hello,",to)
 
 
-hello()
+#hello()
+#name=input("what`s your name?")
+#hello(name)
+
+#old code-calculator
+#x=int(input("what`s x?"))
+#y=int(input("what`s y?"))
+
+#if x>y:
+    #print("x is greater than y")
+#if x<y:
+    #print("x is less than y")
+#if x==y:
+    #print("x is equal to y")
+
+#old code calculator
+#x=int(input("what`s x?"))
+#y=int(input("what`s y?"))
+
+#if x>y:
+    #print("x is greater than y")
+#elif x<y:
+    #print("x is less than y")
+#elif x==y:
+    #print("x is equal to y")
+
+#old  code calculator
+#x=int(input("what`s x?"))
+#y=int(input("what`s y?"))
+
+#if x<y or x>y:
+    #print("x is not equal to y")
+#else:
+    #print("x is equal to y")
+
+#old code calculator
+#score=int(input("score:"))
+
+#if score>=90 and score<=100:
+    #print(" grade:A")
+#elif score>=80 and score<90:
+    #print("grade:B")
+#elif score>=70 and score<80:
+    #print("grade:C")
+#elif score>=60 and score<70:
+    #print("grade:D")
+#elif score>=0 and score<60:
+    #print("grade:F")
+
+#old code calculator
+  
+#x=int(input("what`s x?"))
+
+#if x % 2==0:
+    #print("x is even")
+#else:
+    #print("x is odd")
+
+#old code calculator
+#def main():
+    #x=int(input("what`s x?"))
+    #if is_even(x):
+        #print("even")
+    #else:
+        #print("odd")
+#def is_even(n):
+    #if n % 2 == 0:
+        #return True
+    #else:
+        #return False
+    
+
+#old code calculator
+#def is_even(n):
+     #if n % 2 == 0:
+            #return True
+     #else:
+            #return False
+
+#old code calculator
+#name=input("what`s your name?")
+
+#if name=="harry":
+    #print("gryffindor")
+#elif name=="hermione":
+    #print("gryffindor")
+#elif name=="ron":
+    #print("gryffindor")
+#elif name=="draco":
+    #print("slytherin")
+#else:
+    #print("who?")
+
+#old code calculator
 name=input("what`s your name?")
-hello(name)
+
+match name:
+    case "harry":
+        print("gryffindor")
+    case "hermione":
+        print("gryffindor")
+    case "ron":
+        print("gryffindor")
+    case "draco":
+        print("slytherin")
+    case _:
+        print("who?")
+
+
